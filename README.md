@@ -409,10 +409,6 @@ Explore ODIN through real screenshots captured from the application. The gallery
 </tr>
 </table>---
 
-Adding screenshots: Place the images in "docs/assets/screenshots/" using the exact filenames shown above.
-
-For the complete capture checklist and recommended screen content, see "docs/SCREENSHOTS.md" (docs/SCREENSHOTS.md).
-
 ---
 
 ## 🏗️ Architecture
