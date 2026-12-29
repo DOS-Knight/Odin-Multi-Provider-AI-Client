@@ -1,8 +1,7 @@
 <div align="center">
 
 > **[ PROJECT BANNER PLACEHOLDER ]**
-> Recommended size: 2400 × 800 px (3:1), PNG. Replace this block with
-> `<img src="docs/assets/your-banner.png" alt="Odin banner" width="100%">`
+> <img src="docs/assets/banner-dark.png" alt="Odin banner" width="100%">
 
 <br>
 
