@@ -1,5 +1,5 @@
 <div align="center" style="text-align:center;">
-  <img src="docs/assets/banner.png" alt="Simple AI Text Analyzer Banner" width="100%">
+<img src="docs/assets/banner.png" alt="Simple AI Text Analyzer Banner" width="100%">
 
 <br>
 
@@ -310,26 +310,26 @@ Real screenshots will be added by the developer. Each placeholder below is plain
 
 |                                                                                |                                                                                            |
 |:------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------:|
-| **[SCREENSHOT PLACEHOLDER: MAIN CHAT SCREEN]**<br>conversation with code block | **[SCREENSHOT PLACEHOLDER: LIQUID GLASS COMPOSER]**<br>composer with attach, dictate, send |
-|   **[SCREENSHOT PLACEHOLDER: ATTACHMENTS]**<br>attachment chips in composer    |         **[SCREENSHOT PLACEHOLDER: VOICE RECORDER]**<br>recording with level meter         |
+| <img src="docs/assets/screenshots/01-main-chat.png" width="200" height="70%"/><br>conversation with code block | <img src="docs/assets/screenshots/02-liquid-glass-composer.png" width="200" height="70%"/><br>composer with attach, dictate, send |
+|   <img src="docs/assets/screenshots/09-attachments.png" width="200" height="70%"/><br>attachment chips in composer    |         <img src="docs/assets/screenshots/10-voice-interaction.png" width="200" height="70%"/><br>recording with level meter         |
 
 ### 🔌 Providers and models
 
 |                                                                               |                                                                                  |
 |:-----------------------------------------------------------------------------:|:--------------------------------------------------------------------------------:|
-| **[SCREENSHOT PLACEHOLDER: PROVIDER MANAGEMENT]**<br>provider list and status | **[SCREENSHOT PLACEHOLDER: MODEL SELECTION]**<br>model browser with filter chips |
+| <img src="docs/assets/screenshots/03-ai-providers.png" width="200" height="70%"/><br>provider list and status | <img src="docs/assets/screenshots/04-model-management.png" width="200" height="70%"/><br>model browser with filter chips |
 
 ### 🗂️ Library and organization
 
 |                                                                       |                                                                |
 |:---------------------------------------------------------------------:|:--------------------------------------------------------------:|
-| **[SCREENSHOT PLACEHOLDER: CHAT HISTORY]**<br>search, groups, folders | **[SCREENSHOT PLACEHOLDER: BOOKMARKS]**<br>bookmarked messages |
+| <img src="docs/assets/screenshots/05-chat-history.png" width="200" height="70%"/><br>search, groups, folders | <img src="docs/assets/screenshots/06-bookmarks.png" width="200" height="70%"/><br>bookmarked messages |
 
 ### ⚙️ Settings and about
 
 |                                                                            |                                                                                        |
 |:--------------------------------------------------------------------------:|:--------------------------------------------------------------------------------------:|
-| **[SCREENSHOT PLACEHOLDER: SETTINGS AND PERSONALIZATION]**<br>settings hub | **[SCREENSHOT PLACEHOLDER: ABOUT AND GITHUB LINK]**<br>creator card, repository button |
+| <img src="docs/assets/screenshots/07-settings.png" width="200" height="70%"/><br>settings hub | <img src="docs/assets/screenshots/08-about-github.png" width="200" height="70%"/><br>creator card, repository button |
 
 > The generated placeholder PNGs in `docs/assets/screenshots/` (`01-main-chat.png` … `10-voice-interaction.png`) are optional stand-ins for these slots and are not referenced above.
 
