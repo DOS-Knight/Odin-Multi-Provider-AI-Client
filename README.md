@@ -405,7 +405,9 @@ Explore ODIN through real screenshots captured from the application. The gallery
 <sub>Developer information and GitHub repository access.</sub>
 </td>
 </tr>
-</table>---
+</table>
+
+---
 
 ---
 
