@@ -1,4 +1,4 @@
-<p align="center">
+<div align="center">
   <img src="docs/assets/banner.png" alt="Simple AI Text Analyzer Banner" width="100%">
 
 <br>
@@ -25,7 +25,7 @@
 **[Security](#-security-and-privacy)** ·
 **[Testing](#-testing-and-verification)**
 
-</p>
+</div>
 
 ---
 
