@@ -637,7 +637,6 @@ Provider responses and optional capabilities still depend on the third-party ser
 - **Memory** is manual and is sent to the provider with every message while enabled.
 - **Math** covers a practical LaTeX subset; anything else is shown as source.
 - **Fonts:** Inter and JetBrains Mono are not bundled; system fonts are used for non-Persian/Arabic text.
-- **Languages:** Japanese is not implemented; translations have not had a native-speaker review.
 - **Backups** exclude API keys and attachment files; keys must be re-entered after restoring on a new device.
 
 ---
