@@ -303,7 +303,7 @@ Choose a language at first launch or in **Settings → Language**, or follow the
 
 ---
 
-🖼️ Screenshot Gallery
+## 🖼️ Screenshot Gallery
 
 Explore ODIN through real screenshots captured from the application. The gallery highlights its main screens, visual design, and key workflows.
 
