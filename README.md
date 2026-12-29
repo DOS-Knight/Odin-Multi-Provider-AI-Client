@@ -1,6 +1,6 @@
-<div align="center">
-<img src="docs/assets/banner-dark.png" alt="Odin banner" width="100%">
-
+<p align="center">
+  <img src="assets/banner.png" alt="Simple AI Text Analyzer Banner" width="100%">
+</p>
 <br>
 
 # ✦ ODIN
