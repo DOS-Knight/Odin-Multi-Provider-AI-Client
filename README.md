@@ -299,7 +299,7 @@ Six interface languages are implemented, each with a full string resource set (t
 | French (Français)          | LTR       |
 | Arabic (العربية)           | RTL       |
 
-Choose a language at first launch or in **Settings → Language**, or follow the system language; unsupported system languages fall back to English. **Japanese is not implemented.** Translations were prepared by the project and have not been reviewed by native-speaking editors.
+Choose a language at first launch or in **Settings → Language**, or follow the system language; unsupported system languages fall back to English.
 
 ---
 
