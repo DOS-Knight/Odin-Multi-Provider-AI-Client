@@ -1,5 +1,5 @@
 <div align="center">
-> <img src="docs/assets/banner-dark.png" alt="Odin banner" width="100%">
+<img src="docs/assets/banner-dark.png" alt="Odin banner" width="100%">
 
 <br>
 
