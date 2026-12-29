@@ -14,7 +14,7 @@
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B%20%28API%2026%29-3DDC84?logo=android&logoColor=white)
 ![Kotlin 2.2.20](https://img.shields.io/badge/Kotlin-2.2.20-7F52FF?logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white)
-![Version](https://img.shields.io/badge/version-1.0.0--rc1-8FE0FF)
+![Version](https://img.shields.io/badge/version-1.0.0-8FE0FF)
 ![Device tested](https://img.shields.io/badge/physical%20device-tested%20by%20developer-2EA043)
 ![Languages](https://img.shields.io/badge/languages-6-FFD700)
 [![Latest Release](https://img.shields.io/github/v/release/DOS-Knight/Odin-Multi-Provider-AI-Client?style=flat-square&color=E53935)](https://github.com/DOS-Knight/Odin-Multi-Provider-AI-Client/releases/latest)
@@ -306,8 +306,6 @@ Choose a language at first launch or in **Settings → Language**, or follow the
 🖼️ Screenshot Gallery
 
 Explore ODIN through real screenshots captured from the application. The gallery highlights its main screens, visual design, and key workflows.
-
-«Screenshot specifications: Portrait · 1080 × 2400 px · 9:20 aspect ratio · Dark theme · Sample data only · No real API keys.»
 
 💬 Chat & Conversations
 
@@ -637,6 +635,7 @@ Provider responses and optional capabilities still depend on the third-party ser
 - **Memory** is manual and is sent to the provider with every message while enabled.
 - **Math** covers a practical LaTeX subset; anything else is shown as source.
 - **Fonts:** Inter and JetBrains Mono are not bundled; system fonts are used for non-Persian/Arabic text.
+- **Languages**: Translations have not yet undergone a formal native-speaker review.
 - **Backups** exclude API keys and attachment files; keys must be re-entered after restoring on a new device.
 
 ---
