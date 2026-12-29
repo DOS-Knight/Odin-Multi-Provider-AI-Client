@@ -331,7 +331,6 @@ Real screenshots will be added by the developer. Each placeholder below is plain
 |:--------------------------------------------------------------------------:|:--------------------------------------------------------------------------------------:|
 | <img src="docs/assets/screenshots/07-settings.png" width="200" height="70%"/><br>settings hub | <img src="docs/assets/screenshots/08-about-github.png" width="200" height="70%"/><br>creator card, repository button |
 
-> The generated placeholder PNGs in `docs/assets/screenshots/` (`01-main-chat.png` … `10-voice-interaction.png`) are optional stand-ins for these slots and are not referenced above.
 
 ---
 
