@@ -17,7 +17,8 @@
 ![Version](https://img.shields.io/badge/version-1.0.0--rc1-8FE0FF)
 ![Device tested](https://img.shields.io/badge/physical%20device-tested%20by%20developer-2EA043)
 ![Languages](https://img.shields.io/badge/languages-6-3D7BFF)
-[![Latest Release](https://img.shields.io/github/v/release/DOS-Knight/Odin-Multi-Provider-AI-Client?style=flat-square&color=8FE0FF)]([https://github.com/DOS-Knight/Odin-Multi-Provider-AI-Client/releases/latest](https://github.com/DOS-Knight/Odin-Multi-Provider-AI-Client/releases/tag/v1.0.0))
+[![Latest Release](https://img.shields.io/github/v/release/DOS-Knight/Odin-Multi-Provider-AI-Client?style=flat-square&color=8FE0FF)](https://github.com/DOS-Knight/Odin-Multi-Provider-AI-Client/releases/latest)
+(https://github.com/DOS-Knight/Odin-Multi-Provider-AI-Client/releases/tag/v1.0.0))
 
 **[Features](#-complete-feature-overview)** ·
 **[Providers](#-supported-ai-providers-and-protocols)** ·
