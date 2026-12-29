@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center" style="text-align:center;">
   <img src="docs/assets/banner.png" alt="Simple AI Text Analyzer Banner" width="100%">
 
 <br>
