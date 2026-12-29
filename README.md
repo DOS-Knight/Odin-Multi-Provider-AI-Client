@@ -304,108 +304,113 @@ Choose a language at first launch or in **Settings → Language**, or follow the
 
 🖼️ Screenshot Gallery
 
-Explore ODIN's interface through real application screenshots. The gallery is organized by feature, with consistent image sizing and clear descriptions.
+Explore ODIN's interface through real application screenshots. Discover the design, features and experience across the application's main screens.
 
-«Screenshot specifications: Portrait orientation · 1080 × 2400 px · 9:20 aspect ratio · Dark theme · Sample data only · No real API keys.»
+«Screenshot specifications: Portrait · 1080 × 2400 px · 9:20 aspect ratio · Dark theme · Sample data only · No real API keys.»
 
 💬 Chat & Conversations
 
-<table>
+<table width="100%">
 <tr>
-<td align="center" width="50%">
-<img src="docs/assets/screenshots/01-main-chat.png" width="220" alt="ODIN main chat interface"/>
+<td align="center" width="50%" valign="top">
+<img src="docs/assets/screenshots/01-main-chat.png" width="100%" alt="ODIN main chat interface"/>
 <br/>
-<strong>01 — Main Chat</strong>
+<strong>01 · Main Chat</strong>
 <br/>
-<sub>Chat interface with message bubbles, formatted responses and code blocks.</sub>
+<sub>Conversations, formatted responses and code blocks.</sub>
 </td>
-<td align="center" width="50%">
-<img src="docs/assets/screenshots/02-liquid-glass-composer.png" width="220" alt="ODIN liquid glass message composer"/>
+<td align="center" width="50%" valign="top">
+<img src="docs/assets/screenshots/02-liquid-glass-composer.png" width="100%" alt="ODIN liquid glass composer"/>
 <br/>
-<strong>02 — Message Composer</strong>
+<strong>02 · Message Composer</strong>
 <br/>
-<sub>Liquid Glass-inspired composer with attachment, voice input and send controls.</sub>
+<sub>Liquid Glass-inspired composer with attachment and voice controls.</sub>
 </td>
 </tr>
 <tr>
-<td align="center" width="50%">
-<img src="docs/assets/screenshots/09-attachments.png" width="220" alt="ODIN attachment interface"/>
+<td align="center" width="50%" valign="top">
+<img src="docs/assets/screenshots/09-attachments.png" width="100%" alt="ODIN attachments"/>
 <br/>
-<strong>03 — Attachments</strong>
+<strong>03 · Attachments</strong>
 <br/>
-<sub>File attachment previews and supported content displayed in the composer.</sub>
+<sub>File previews and attachment management.</sub>
 </td>
-<td align="center" width="50%">
-<img src="docs/assets/screenshots/10-voice-interaction.png" width="220" alt="ODIN voice interaction"/>
+<td align="center" width="50%" valign="top">
+<img src="docs/assets/screenshots/10-voice-interaction.png" width="100%" alt="ODIN voice interaction"/>
 <br/>
-<strong>04 — Voice Interaction</strong>
+<strong>04 · Voice Interaction</strong>
 <br/>
-<sub>Voice recording interface with recording controls and audio level visualization.</sub>
-</td>
-</tr>
-</table>🔌 AI Providers & Models
-
-<table>
-<tr>
-<td align="center" width="50%">
-<img src="docs/assets/screenshots/03-ai-providers.png" width="220" alt="ODIN AI provider management"/>
-<br/>
-<strong>05 — Provider Management</strong>
-<br/>
-<sub>Configured AI providers, connection status and provider management.</sub>
-</td>
-<td align="center" width="50%">
-<img src="docs/assets/screenshots/04-model-management.png" width="220" alt="ODIN model browser"/>
-<br/>
-<strong>06 — Model Browser</strong>
-<br/>
-<sub>Browse and manage available models with filtering and selection controls.</sub>
+<sub>Voice recording controls and audio level visualization.</sub>
 </td>
 </tr>
-</table>🗂️ Chat Library & Organization
-
-<table>
 <tr>
-<td align="center" width="50%">
-<img src="docs/assets/screenshots/05-chat-history.png" width="220" alt="ODIN chat history"/>
-<br/>
-<strong>07 — Chat History</strong>
-<br/>
-<sub>Search conversations and organize chats using groups and folders.</sub>
-</td>
-<td align="center" width="50%">
-<img src="docs/assets/screenshots/06-bookmarks.png" width="220" alt="ODIN bookmarks"/>
-<br/>
-<strong>08 — Bookmarks</strong>
-<br/>
-<sub>Keep important messages accessible through the bookmarks collection.</sub>
+<td colspan="2" align="left">
+### 🔌 AI Providers & Models
 </td>
 </tr>
-</table>⚙️ Settings & Application Information
-
-<table>
 <tr>
-<td align="center" width="50%">
-<img src="docs/assets/screenshots/07-settings.png" width="220" alt="ODIN settings"/>
+<td align="center" width="50%" valign="top">
+<img src="docs/assets/screenshots/03-ai-providers.png" width="100%" alt="ODIN AI providers"/>
 <br/>
-<strong>09 — Settings</strong>
+<strong>05 · Provider Management</strong>
 <br/>
-<sub>Application preferences, appearance and configuration options.</sub>
+<sub>Provider configurations and connection status.</sub>
 </td>
-<td align="center" width="50%">
-<img src="docs/assets/screenshots/08-about-github.png" width="220" alt="ODIN about and GitHub screen"/>
+<td align="center" width="50%" valign="top">
+<img src="docs/assets/screenshots/04-model-management.png" width="100%" alt="ODIN model browser"/>
 <br/>
-<strong>10 — About ODIN</strong>
+<strong>06 · Model Browser</strong>
 <br/>
-<sub>Application information, developer attribution and GitHub repository access.</sub>
+<sub>Browse, filter and manage AI models.</sub>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="left">
+### 🗂️ Chat Library & Organization
+</td>
+</tr>
+<tr>
+<td align="center" width="50%" valign="top">
+<img src="docs/assets/screenshots/05-chat-history.png" width="100%" alt="ODIN chat history"/>
+<br/>
+<strong>07 · Chat History</strong>
+<br/>
+<sub>Search conversations and organize folders and groups.</sub>
+</td>
+<td align="center" width="50%" valign="top">
+<img src="docs/assets/screenshots/06-bookmarks.png" width="100%" alt="ODIN bookmarks"/>
+<br/>
+<strong>08 · Bookmarks</strong>
+<br/>
+<sub>Save and revisit important messages.</sub>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="left">
+### ⚙️ Settings & Application Information
+</td>
+</tr>
+<tr>
+<td align="center" width="50%" valign="top">
+<img src="docs/assets/screenshots/07-settings.png" width="100%" alt="ODIN settings"/>
+<br/>
+<strong>09 · Settings</strong>
+<br/>
+<sub>Appearance, preferences and application configuration.</sub>
+</td>
+<td align="center" width="50%" valign="top">
+<img src="docs/assets/screenshots/08-about-github.png" width="100%" alt="ODIN about screen"/>
+<br/>
+<strong>10 · About ODIN</strong>
+<br/>
+<sub>Developer information and GitHub repository access.</sub>
 </td>
 </tr>
 </table>---
 
-Adding screenshots: Place the original screenshots in "docs/assets/screenshots/" using the filenames shown above. The gallery will display them automatically once the corresponding image files are added.
+Adding screenshots: Place the images in "docs/assets/screenshots/" using the exact filenames shown above.
 
-For the complete screenshot capture checklist and recommended screen content, see "docs/SCREENSHOTS.md" (docs/SCREENSHOTS.md).
-
+For the complete capture checklist and recommended screen content, see "docs/SCREENSHOTS.md" (docs/SCREENSHOTS.md).
 
 ---
 
