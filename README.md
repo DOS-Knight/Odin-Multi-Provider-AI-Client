@@ -552,7 +552,7 @@ The debug APK is written to `app/build/outputs/apk/debug/`; the release APK is w
 4. Tap **Test connection**, then **Browse models** and choose a model.
 5. Return to chat and send a message.
 
-### Provider configuration
+### 🛠️ Provider configuration
 
 | Provider                                                 | What you need                                                                                                                                                |
 |----------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -563,7 +563,7 @@ The debug APK is written to `app/build/outputs/apk/debug/`; the release APK is w
 | LM Studio                                                | LM Studio's local server enabled and reachable at its LAN IP; no key normally                                                                                |
 | Custom REST                                              | Endpoint, method, auth, JSON body template (`{{model}}`, `{{prompt}}`, `{{messages_json}}`), reply text path, optional stream path                           |
 
-### API key configuration
+### 🗝️ API key configuration
 
 Enter the key in the provider form. It is encrypted before it is stored (see below) and is shown only as masked input. You can remove all stored keys at once from **Settings → Data & privacy**.
 
