@@ -1,6 +1,6 @@
 <p align="center">
   <img src="docs/assets/banner.png" alt="Simple AI Text Analyzer Banner" width="100%">
-</p>
+
 <br>
 
 # ✦ ODIN
@@ -25,7 +25,7 @@
 **[Security](#-security-and-privacy)** ·
 **[Testing](#-testing-and-verification)**
 
-</div>
+</p>
 
 ---
 
