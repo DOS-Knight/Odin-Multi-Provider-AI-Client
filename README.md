@@ -1,6 +1,4 @@
 <div align="center">
-
-> **[ PROJECT BANNER PLACEHOLDER ]**
 > <img src="docs/assets/banner-dark.png" alt="Odin banner" width="100%">
 
 <br>
