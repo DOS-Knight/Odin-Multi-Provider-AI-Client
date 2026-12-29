@@ -136,7 +136,7 @@ ODIN is built with Kotlin and Jetpack Compose. This README documents the impleme
 
 Odin separates **protocols** (how requests are formed and parsed) from **presets** (a name, protocol and base URL filled in for you).
 
-### Protocols
+### 🪧 Protocols
 
 | Protocol              | Chat endpoint                                               | Default authentication                         | Streaming                                        | Model list                                        |
 |-----------------------|-------------------------------------------------------------|------------------------------------------------|--------------------------------------------------|---------------------------------------------------|
@@ -149,7 +149,7 @@ Odin separates **protocols** (how requests are formed and parsed) from **presets
 
 Anthropic requests use a `max_tokens` default of 4096 unless the assistant or provider sets another value.
 
-### Presets
+### 🧩 Presets
 
 | Preset        | Protocol          | Base URL                                                     |
 |---------------|-------------------|--------------------------------------------------------------|
@@ -166,7 +166,7 @@ Anthropic requests use a `max_tokens` default of 4096 unless the assistant or pr
 
 Presets never fill in a model ID. You choose a model from the provider's live list or type an ID. **Any service that implements the OpenAI chat format can be added with the OpenAI-compatible protocol even if it has no preset**; compatibility with services that deviate from the format is not guaranteed.
 
-### Provider management
+### 🤖 Provider management
 
 - Add, edit, **duplicate**, enable/disable, delete, and **set a default** provider.
 - Fields: name, protocol, base URL, API key, default model ID, timeout, optional temperature and max output tokens, authentication mode (default, bearer, custom header, query parameter for custom REST, none), and custom headers (one `Name: value` per line).
