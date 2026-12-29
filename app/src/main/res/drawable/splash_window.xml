@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pre-Android-12 launch window: midnight background with the centred Odin mark. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item><color android:color="@color/odin_splash_bg" /></item>
+    <item android:width="120dp" android:height="120dp" android:gravity="center" android:drawable="@drawable/ic_splash_icon" />
+</layer-list>

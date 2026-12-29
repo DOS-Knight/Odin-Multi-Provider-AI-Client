@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><defs>
+<linearGradient id="ring" gradientUnits="userSpaceOnUse" x1="30" y1="30" x2="78" y2="78"><stop offset="0" stop-color="#F4F7FB"/><stop offset="1" stop-color="#8E9BB0"/></linearGradient>
+<linearGradient id="head" gradientUnits="userSpaceOnUse" x1="48" y1="22" x2="60" y2="45"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#A9B4C6"/></linearGradient>
+<linearGradient id="guard" gradientUnits="userSpaceOnUse" x1="43" y1="39" x2="65" y2="47"><stop offset="0" stop-color="#E6ECF4"/><stop offset="1" stop-color="#8E9BB0"/></linearGradient>
+<linearGradient id="shaft" gradientUnits="userSpaceOnUse" x1="54" y1="45" x2="54" y2="86"><stop offset="0" stop-color="#DDE3EC"/><stop offset="1" stop-color="#7F8CA1"/></linearGradient>
+<linearGradient id="eye" gradientUnits="userSpaceOnUse" x1="50" y1="50" x2="58" y2="58"><stop offset="0" stop-color="#8FE0FF"/><stop offset="1" stop-color="#3D7BFF"/></linearGradient>
+</defs><g transform="translate(512.0,512.0) scale(13.76) translate(-54,-54)"><path d="M62.99,31.75 A24,24 0 1,1 45.01,31.75" fill="none" stroke="url(#ring)" stroke-width="3.4" stroke-linecap="round"/><path d="M54,22 C57,28 60,33 60,37 L54,45 L48,37 C48,33 51,28 54,22 Z" fill="url(#head)"/><path d="M54,43 L43,39 L47,47 L54,47 Z M54,43 L65,39 L61,47 L54,47 Z" fill="url(#guard)"/><path d="M53,45 L55,45 L55,80 L54,86 L53,80 Z" fill="url(#shaft)"/><path d="M54,50 L58,54 L54,58 L50,54 Z" fill="url(#eye)"/></g></svg>

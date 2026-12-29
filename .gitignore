@@ -1,0 +1,47 @@
+# Gradle / Android build output
+.gradle/
+build/
+/captures
+.kotlin/
+*.apk
+*.aab
+*.ap_
+*.dex
+.externalNativeBuild/
+.cxx/
+
+# Local configuration (never commit)
+local.properties
+secrets.properties
+keystore.properties
+*.properties.local
+.env
+.env.*
+*.pem
+*.p12
+google-services.json
+
+# Signing material
+*.jks
+*.keystore
+*.pfx
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local tool output
+*.log
+hs_err_pid*
+/tools/.build/
+__pycache__/
+
+# Keep these tracked
+!gradle/wrapper/gradle-wrapper.jar
+!app/libs/*.aar

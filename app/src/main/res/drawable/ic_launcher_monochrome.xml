@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Single-colour layer for Android 13+ themed icons; same geometry as the foreground. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M62.99,31.75 A24,24 0 1,1 45.01,31.75" android:strokeWidth="3.4" android:strokeLineCap="round" android:strokeColor="#FFFFFFFF" />
+    <path android:pathData="M54,22 C57,28 60,33 60,37 L54,45 L48,37 C48,33 51,28 54,22 Z" android:fillColor="#FFFFFFFF" />
+    <path android:pathData="M54,43 L43,39 L47,47 L54,47 Z M54,43 L65,39 L61,47 L54,47 Z" android:fillColor="#FFFFFFFF" />
+    <path android:pathData="M53,45 L55,45 L55,80 L54,86 L53,80 Z" android:fillColor="#FFFFFFFF" />
+    <path android:pathData="M54,50 L58,54 L54,58 L50,54 Z" android:fillColor="#FFFFFFFF" />
+</vector>

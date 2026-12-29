@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Intentional lint decisions. Everything not listed here keeps its default severity, and errors fail the build. -->
+<lint>
+    <!-- Plain HTTP must work for self-hosted servers (Ollama, LM Studio) reached by LAN/Tailscale IP, which
+         network-security-config cannot express. UrlPolicy (code, unit-tested) refuses credentials over HTTP to public hosts,
+         and the config hard-denies cleartext for the well-known API hosts. -->
+    <issue id="InsecureBaseConfiguration" severity="ignore" />
+    <issue id="UsesCleartextTraffic" severity="ignore" />
+</lint>
