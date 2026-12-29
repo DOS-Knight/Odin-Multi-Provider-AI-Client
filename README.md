@@ -552,7 +552,7 @@ The debug APK is written to `app/build/outputs/apk/debug/`; the release APK is w
 4. Tap **Test connection**, then **Browse models** and choose a model.
 5. Return to chat and send a message.
 
-### 🛠️ Provider configuration
+### 🗃️ Provider configuration
 
 | Provider                                                 | What you need                                                                                                                                                |
 |----------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
