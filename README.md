@@ -21,7 +21,7 @@
 
 **[Features](#-complete-feature-overview)** ·
 **[Providers](#-supported-ai-providers-and-protocols)** ·
-**[Screenshots](#-screenshot-gallery)** ·
+**[Screenshots](#odin-screenshots)** ·
 **[Install](#-installation)** ·
 **[Security](#-security-and-privacy)** ·
 **[Testing](#-testing-and-verification)**
@@ -52,7 +52,7 @@ ODIN is built with Kotlin and Jetpack Compose. This README documents the impleme
 10. [Memory and personalization](#-memory-and-personalization)
 11. [User interface and design system](#-user-interface-and-design-system)
 12. [Localization](#-localization)
-13. [Screenshot gallery](#-screenshot-gallery)
+13. [Screenshot gallery](#odin-screenshots)
 14. [Architecture](#-architecture)
 15. [Technology stack](#-technology-stack)
 16. [Project structure](#-project-structure)
@@ -302,7 +302,7 @@ Six interface languages are implemented, each with a full string resource set (t
 Choose a language at first launch or in **Settings → Language**, or follow the system language; unsupported system languages fall back to English.
 
 ---
-
+<a id="odin-screenshots"></a>
 ### 🖼️ Screenshot Gallery
 
 Explore ODIN through real screenshots captured from the application. The gallery highlights its main screens, visual design, and key workflows.
