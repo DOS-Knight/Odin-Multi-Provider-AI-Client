@@ -14,9 +14,10 @@
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B%20%28API%2026%29-3DDC84?logo=android&logoColor=white)
 ![Kotlin 2.2.20](https://img.shields.io/badge/Kotlin-2.2.20-7F52FF?logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white)
-[![Latest Release](https://img.shields.io/github/v/release/DOS-Knight/Odin-Multi-Provider-AI-Client?style=flat-square&color=8FE0FF)](https://github.com/DOS-Knight/Odin-Multi-Provider-AI-Client/releases/latest)
+![Version](https://img.shields.io/badge/version-1.0.0--rc1-8FE0FF)
 ![Device tested](https://img.shields.io/badge/physical%20device-tested%20by%20developer-2EA043)
 ![Languages](https://img.shields.io/badge/languages-6-3D7BFF)
+[![Latest Release](https://img.shields.io/github/v/release/DOS-Knight/Odin-Multi-Provider-AI-Client?style=flat-square&color=8FE0FF)](https://github.com/DOS-Knight/Odin-Multi-Provider-AI-Client/releases/latest)
 
 **[Features](#-complete-feature-overview)** ·
 **[Providers](#-supported-ai-providers-and-protocols)** ·
