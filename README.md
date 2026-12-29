@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Simple AI Text Analyzer Banner" width="100%">
+  <img src="docs/assets/banner-dark.png" alt="Simple AI Text Analyzer Banner" width="100%">
 </p>
 <br>
 
