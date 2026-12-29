@@ -699,5 +699,6 @@ Built with Kotlin, Jetpack Compose, Hilt, Room, OkHttp, ML Kit, Tesseract4Androi
 <div align="center">
 
 <sub>ODIN, Multi-Provider AI Client · Created by Amir Ali Rezaei</sub>
+_{ODIN, Multi-Provider AI Client · Created by Amir Ali Rezaei}
 
 </div>
